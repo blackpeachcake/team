@@ -1,0 +1,8 @@
+node_modules/
+out/
+.next/
+.firebase/
+firebase-debug.log
+.playwright-mcp/
+*.png
+.DS_Store
