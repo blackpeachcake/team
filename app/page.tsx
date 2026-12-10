@@ -25,7 +25,7 @@ export default function Home() {
             쉽고 재미있게.
           </h1>
           <p className="hero-sub">
-            올라플랩은 생활 속 궁금증을 기술로 풀어내는 작은 팀입니다.
+            올라프랩은 생활 속 궁금증을 기술로 풀어내는 작은 팀입니다.
           </p>
           <a className="btn-primary" href="#services">
             우리가 만든 서비스 보기
@@ -49,7 +49,7 @@ export default function Home() {
             서비스
           </Reveal>
           <Reveal as="p" className="section-desc">
-            올라플랩이 만들고 있는 서비스를 소개합니다.
+            올라프랩이 만들고 있는 서비스를 소개합니다.
           </Reveal>
 
           <Reveal className="card">
